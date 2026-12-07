@@ -2,7 +2,7 @@
 ## About
 This is my first GitHub repository created in ICT Lab.
 ## Student Info
-- Name: [Your Name]
+- Name: [Asfandyar khan]
 - Program: BSIT
 - Date: October, 2025
 ## Skills I'm Learning
